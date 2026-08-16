@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusCare - Smart Campus Issue & Lost & Found System</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS with Cache Buster -->
+    <link rel="stylesheet" href="css/style.css?v=1.2">
+</head>
+<body>
+
+    <!-- ===== Navbar Start ===== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="index.html">
+                <i class="bi bi-mortarboard-fill"></i> CampusCare
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-outline-light" href="login.php">Login</a>
+                    </li>
+                    <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+                        <a class="btn btn-warning fw-bold" href="register.php">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- ===== Navbar End ===== -->
+
+
+    <!-- ===== Hero Section Start ===== -->
+    <section class="bg-light py-5 border-bottom">
+        <div class="container py-4">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-5 fw-bold text-dark mb-3">
+                        Smart Campus Issue & Lost-Found Management
+                    </h1>
+                    <p class="lead text-muted mb-4">
+                        A centralized platform for students and administration to report lost items, submit campus maintenance complaints, and track resolutions easily.
+                    </p>
+                    <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                        <a href="register.php" class="btn btn-primary btn-lg px-4 me-md-2 fw-bold">
+                            <i class="bi bi-person-plus-fill"></i> Get Started
+                        </a>
+                        <a href="login.php" class="btn btn-outline-secondary btn-lg px-4">
+                            <i class="bi bi-box-arrow-in-right"></i> Report Issue
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center mt-4 mt-lg-0">
+                    <img src="images/hero.png" class="img-fluid rounded-3 shadow-lg" alt="Campus Care Hero Image" 
+                         onerror="this.src='https://via.placeholder.com/600x400?text=CampusCare+System';">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== Hero Section End ===== -->
+
+
+    <!-- ===== Features Section Start ===== -->
+    <section id="features" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Key Features</h2>
+                <p class="text-muted">Everything you need to manage campus issues efficiently</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Lost & Found Card -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center p-4">
+                            <div class="feature-icon bg-primary text-white fs-1 rounded-circle mb-3 mx-auto d-flex align-items-center justify-content-center" style="width: 70px; height: 70px;">
+                                <i class="bi bi-search"></i>
+                            </div>
+                            <h4 class="card-title fw-bold">Lost & Found</h4>
+                            <p class="card-text text-muted">
+                                Report lost items or submit details of found items to help reunite belongings with their owners.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Complaint System Card -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center p-4">
+                            <div class="feature-icon bg-warning text-dark fs-1 rounded-circle mb-3 mx-auto d-flex align-items-center justify-content-center" style="width: 70px; height: 70px;">
+                                <i class="bi bi-tools"></i>
+                            </div>
+                            <h4 class="card-title fw-bold">Issue Reporting</h4>
+                            <p class="card-text text-muted">
+                                Submit campus maintenance issues like Wi-Fi errors, broken furniture, or electrical problems.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Status Tracking Card -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center p-4">
+                            <div class="feature-icon bg-success text-white fs-1 rounded-circle mb-3 mx-auto d-flex align-items-center justify-content-center" style="width: 70px; height: 70px;">
+                                <i class="bi bi-clock-history"></i>
+                            </div>
+                            <h4 class="card-title fw-bold">Live Tracking</h4>
+                            <p class="card-text text-muted">
+                                Track the status of your complaints and lost item claims in real-time from your dashboard.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== Features Section End ===== -->
+
+
+    <!-- ===== Footer Start ===== -->
+    <footer id="about" class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-1">&copy; 2026 CampusCare. All Rights Reserved.</p>
+            <small class="text-secondary">Smart Campus Issue & Lost & Found Management System</small>
+        </div>
+    </footer>
+    <!-- ===== Footer End ===== -->
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

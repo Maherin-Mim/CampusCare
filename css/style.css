@@ -1,0 +1,307 @@
+/* ==========================================================================
+   CampusCare - Professional Modern SaaS UI Design System
+   ========================================================================== */
+
+/* 1. Fonts & CSS Design Tokens */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    /* Brand Colors (Modern Enterprise Navy Palette) */
+    --cc-primary: #0F172A;        /* Deep Navy Blue */
+    --cc-primary-light: #1E293B;  /* Slate Navy */
+    --cc-accent: #2563EB;         /* Bright Sapphire Blue */
+    --cc-teal: #0D9488;           /* Cyan/Teal Accent */
+    
+    /* Functional Colors */
+    --cc-success: #10B981;        /* Emerald Green */
+    --cc-warning: #F59E0B;        /* Amber Orange */
+    --cc-danger: #EF4444;         /* Crimson Red */
+    --cc-info: #3B82F6;           /* Ocean Info */
+    
+    /* Background & Neutrals */
+    --cc-bg-main: #F8FAFC;        /* Cool Ultra Light Gray */
+    --cc-bg-card: #FFFFFF;        /* Pure White */
+    --cc-bg-subtle: #EDF2F7;      /* Subtle Neutral */
+    
+    /* Typography & Contrast Colors */
+    --cc-text-main: #0F172A;      /* Dark Charcoal Heading */
+    --cc-text-muted: #64748B;     /* Muted Supporting Text */
+    --cc-text-light: #94A3B8;     /* Light Detail Text */
+    --cc-border: #E2E8F0;         /* Modern Slate Border */
+    
+    /* Elevation & Shadows */
+    --cc-shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+    --cc-shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.05), 0 8px 10px -6px rgba(15, 23, 42, 0.03);
+    --cc-shadow-lg: 0 20px 30px -10px rgba(15, 23, 42, 0.08), 0 10px 15px -5px rgba(15, 23, 42, 0.04);
+    --cc-radius: 14px;
+}
+
+/* 2. Global Resets & Typography Base */
+body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    background-color: var(--cc-bg-main) !important;
+    color: var(--cc-text-main) !important;
+    line-height: 1.6;
+    letter-spacing: -0.01em;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--cc-text-main) !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em !important;
+}
+
+p {
+    color: var(--cc-text-muted);
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.2s ease-in-out;
+}
+
+/* 3. Modern Executive Navbar */
+.navbar, nav.bg-primary {
+    background: var(--cc-primary) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 14px 0 !important;
+    box-shadow: var(--cc-shadow-md) !important;
+    backdrop-filter: blur(8px);
+}
+
+.navbar-brand {
+    font-weight: 800 !important;
+    font-size: 1.35rem !important;
+    color: #FFFFFF !important;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navbar-brand i {
+    color: var(--cc-accent);
+}
+
+.navbar .nav-link {
+    color: #94A3B8 !important;
+    font-weight: 500;
+    padding: 8px 16px !important;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.navbar .nav-link:hover, .navbar .nav-link.active {
+    color: #FFFFFF !important;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+/* 4. Enterprise Cards Architecture */
+.card {
+    border: 1px solid var(--cc-border) !important;
+    border-radius: var(--cc-radius) !important;
+    background: var(--cc-bg-card) !important;
+    box-shadow: var(--cc-shadow-md) !important;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-4px) !important;
+    box-shadow: var(--cc-shadow-lg) !important;
+    border-color: #CBD5E1 !important;
+}
+
+/* Card Visual Accent Banners */
+.card.border-primary { border-top: 4px solid var(--cc-accent) !important; }
+.card.border-success { border-top: 4px solid var(--cc-success) !important; }
+.card.border-info { border-top: 4px solid var(--cc-teal) !important; }
+.card.border-warning { border-top: 4px solid var(--cc-warning) !important; }
+
+/* 5. Custom Button System */
+.btn {
+    font-weight: 600 !important;
+    border-radius: 10px !important;
+    padding: 10px 22px !important;
+    transition: all 0.2s ease !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-primary {
+    background: var(--cc-accent) !important;
+    border: 1px solid var(--cc-accent) !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25) !important;
+}
+
+.btn-primary:hover {
+    background: #1D4ED8 !important;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.35) !important;
+}
+
+.btn-outline-primary {
+    color: var(--cc-accent) !important;
+    border: 1.5px solid var(--cc-accent) !important;
+    background: transparent !important;
+}
+
+.btn-outline-primary:hover {
+    background: var(--cc-accent) !important;
+    color: #FFFFFF !important;
+}
+
+.btn-success, .btn-outline-success:hover {
+    background: var(--cc-success) !important;
+    border-color: var(--cc-success) !important;
+    color: #FFFFFF !important;
+}
+
+.btn-danger {
+    background: var(--cc-danger) !important;
+    border-color: var(--cc-danger) !important;
+    color: #FFFFFF !important;
+}
+
+.btn-warning {
+    background: var(--cc-warning) !important;
+    border-color: var(--cc-warning) !important;
+    color: #0F172A !important;
+}
+
+/* 6. Form Controls & Inputs Optimization */
+.form-control, .form-select {
+    border-radius: 10px !important;
+    padding: 12px 16px !important;
+    border: 1px solid var(--cc-border) !important;
+    background-color: #FFFFFF !important;
+    color: var(--cc-text-main) !important;
+    font-size: 0.95rem;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--cc-accent) !important;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12) !important;
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--cc-text-main);
+    font-size: 0.88rem;
+    margin-bottom: 6px;
+}
+
+/* 7. Marketplace-Style Lost & Found Section */
+.lost-found-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.lost-found-card img {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid var(--cc-border);
+}
+
+.badge {
+    padding: 6px 12px !important;
+    border-radius: 6px !important;
+    font-weight: 600 !important;
+    font-size: 0.78rem !important;
+    letter-spacing: 0.02em;
+}
+
+.badge.bg-danger, .badge.bg-warning {
+    background-color: rgba(239, 68, 68, 0.1) !important;
+    color: var(--cc-danger) !important;
+    border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.badge.bg-success {
+    background-color: rgba(16, 185, 129, 0.1) !important;
+    color: var(--cc-success) !important;
+    border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.badge.bg-info, .badge.bg-primary {
+    background-color: rgba(37, 99, 235, 0.1) !important;
+    color: var(--cc-accent) !important;
+    border: 1px solid rgba(37, 99, 235, 0.2);
+}
+
+/* 8. SaaS Chat & Messaging Interface */
+.chat-box {
+    height: 440px;
+    overflow-y: auto;
+    background-color: #F1F5F9;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid var(--cc-border);
+}
+
+.message-bubble {
+    max-width: 68%;
+    padding: 12px 18px;
+    border-radius: 14px;
+    margin-bottom: 14px;
+    font-size: 0.92rem;
+    box-shadow: var(--cc-shadow-sm);
+}
+
+.sent {
+    background: var(--cc-primary);
+    color: #FFFFFF;
+    margin-left: auto;
+    border-bottom-right-radius: 2px;
+}
+
+.received {
+    background: #FFFFFF;
+    color: var(--cc-text-main);
+    border: 1px solid var(--cc-border);
+    margin-right: auto;
+    border-bottom-left-radius: 2px;
+}
+
+/* 9. Clean Data Tables Layout */
+.table {
+    vertical-align: middle;
+    color: var(--cc-text-main) !important;
+}
+
+.table thead th {
+    background-color: #F1F5F9 !important;
+    color: var(--cc-text-muted) !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--cc-border) !important;
+}
+
+.table tbody td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--cc-border);
+}
+
+/* 10. Hero Banner Adjustments */
+.hero-section {
+    background: linear-gradient(135deg, var(--cc-primary) 0%, #1E293B 100%);
+    color: #FFFFFF !important;
+    padding: 80px 0;
+    border-radius: var(--cc-radius);
+    margin-bottom: 40px;
+}
+
+.hero-section h1 {
+    color: #FFFFFF !important;
+    font-size: 2.8rem;
+}
+
+.hero-section p {
+    color: #94A3B8 !important;
+}
